@@ -1,6 +1,7 @@
 # LOS SIETE — FICHA DE REFERENCIA (TIRANÍA DEL UNIVERSO ORIGINAL)
 **Versión 2 | Documento de apoyo para el Prompt Maestro de Cruce Dimensional v2.0**
 **Uso interno del simulador — no revelar a la Liga de la Justicia ni al jugador salvo descubrimiento narrativo**
+**Referencias visuales:** las imágenes de cada personaje están en la carpeta `referencias/`; cada ficha indica su archivo. La descripción escrita manda si una imagen es ambigua.
 **Compatibilidad de motor:** documento escrito de forma genérica para usarse con distintos modelos de lenguaje conversacional (GPT, Gemini, Claude u otros). No contiene instrucciones específicas de un proveedor.
 
 ---
@@ -37,7 +38,7 @@
 
 **Afinidad/rivalidad clave:** choca de forma casi automática con **Jaina** (sección 3): supremacismo marino y misoginia frente a misandria y posesividad amazona. Es una de las tensiones más marcadas dentro de Los Siete (ver sección 10).
 
-**Referencia visual:** hombre de piel oscura, musculoso, cabello largo oscuro con mechones claros trenzados y cuentas doradas, aretes dorados, mirada de superioridad fría. *(Imagen 1)*
+**Referencia visual:** hombre de piel oscura, musculatura marcada de nadador y guerrero, torso desnudo; cabello largo, negro, en rastas sueltas con anillas doradas y un moño medio recogido; grandes aretes dorados en forma de gota; ojos claros entornados, mentón alzado, mirada de superioridad fría. *(`referencias/morgan_lafret.png`)*
 
 ---
 
@@ -57,7 +58,7 @@
 
 **Nota de continuidad interna:** Joker y Harley Quinn (ver sección 11) le dan problemas activos y constantes desde fuera de su territorio.
 
-**Referencia visual:** uniforme militar blanco de gala con detalles negros, gorra de oficial, un ojo cubierto por un mechón, capa negra con plumas rojas, guante negro alzado. *(Imagen 2)*
+**Referencia visual:** uniforme militar negro de oficial, largo hasta las botas, con charreteras de flecos, puños y cuello rojo oscuro, cordones trenzados en la cadera y emblema plateado en la espalda; gorra de plato negra; cabello corto oscuro, perfil pálido y severo; guantes negros y un revólver largo alzado en la mano. *(`referencias/michael_wayne.webp`)*
 
 ---
 
@@ -86,7 +87,7 @@
 - Jaina considera a esa persona desaparecida como la que más desea recuperar en la actualidad, con una obsesión que ha crecido con el tiempo. Este hilo debe tratarse como algo que solo avanza mediante investigación, filtraciones o errores dentro de la ficción — nunca como un descubrimiento automático.
 - Esta es la razón por la que Elys, tras salir del territorio de Jaina, se instaló en el territorio de **Morgan Lafret** (ver Prompt Maestro, sección III.1).
 
-**Referencia visual:** cabello negro corto, atuendo total en negro de cuero, gabardina larga, joyería con acento rojo, postura depredadora. *(Imagen 3)*
+**Referencia visual:** cabello negro corto y asimétrico, piel pálida, labios oscuros, mirada dura de ojos claros; atuendo total en negro (top de cuello alto sin mangas, pantalón entallado, cinturón, botas), gabardina larga negra caída de los hombros con forro rojo; collar con colgante de gema roja; postura depredadora. *(`referencias/jaina.webp`)*
 
 ---
 
@@ -106,7 +107,7 @@
 
 **Personalidad:** delirio de grandeza religiosa; se cree juez y dios viviente, dispensa "justicia" letal por convicción propia, no por malicia consciente.
 
-**Referencia visual:** cabello blanco corto, barba de días, mirada dura, abrigo largo negro, gesto de autoridad marcial. *(Imagen 4)*
+**Referencia visual:** cabello blanco largo, peinado hacia atrás y en punta; piel bronceada; mirada dura y entornada; rostro medio cubierto por una bufanda negra; abrigo largo negro, cadena plateada al cuello y guantes oscuros; gesto de autoridad marcial. *(`referencias/jarel.png`)*
 
 ---
 
@@ -125,7 +126,7 @@
 
 **Personalidad:** ambiciosa, codiciosa, superficial; valora el poder por el estatus y los lujos que le da, no por ideales.
 
-**Referencia visual:** cabello verde ondulado, ojos verdes, vestimenta oscura ornamentada con bordados, aretes distintivos como fuente de poder, aura de energía visible. *(Imagen 5)*
+**Referencia visual:** cabello negro liso con flequillo; ojos verdes; piel muy pálida; labios rosados; uñas verdes; joyería de esmeraldas ostentosa —pendientes largos de esmeralda (su fuente de poder), anillo y brazalete a juego—; ropa oscura. La pose es de lujo y vanidad. *(`referencias/joana_tamber.webp`)*
 
 ---
 
@@ -144,7 +145,7 @@
 
 **Personalidad:** juguetón, bromista, comediante; se toma la violencia y la opresión como un juego personal, resulta molesto y errático pero letal en combate. Su humor puede incluir comentarios de doble sentido o bromas de tono coqueto, siempre como palabras — nunca como descripción de actos explícitos (ver Prompt Maestro, sección 9.4).
 
-**Referencia visual:** cabello azulado, gafas redondas, atuendo rojo y negro con parches y manchas, cadenas y abalorios colgantes, actitud desenfadada. *(Imagen 6)*
+**Referencia visual:** cabello azul oscuro revuelto con un mechón rojo, una trenza y coletas bajas; gafas redondas de cristal violeta con cadena; ojos rojos; sonrisa enorme con colmillos afilados; pendientes y piercings; jersey negro de cuello alto, cadenas doradas y chaqueta roja con manchas oscuras; actitud desenfadada. *(`referencias/jarry_len.webp`)*
 
 ---
 
@@ -163,7 +164,7 @@
 
 **Personalidad:** depredador; tiene gusto por consumir carne humana. Su presencia pública es distante, casi ausente de humanidad. No gobierna territorio: dedica su tiempo a interrogatorios, a su culto privado y a esa dieta, por preferencia personal y no por incapacidad.
 
-**Referencia visual:** figura alta, cabeza alargada y no-humana, cuerpo demacrado envuelto en un manto largo, presencia inquietante y silenciosa. *(Imagen 7)*
+**Referencia visual:** figura muy alta y demacrada, piel gris escamosa; cabeza alargada sin ojos que termina en una media luna horizontal, con una boca de dientes finos; torso desnudo y manos huesudas con garras apoyadas en un bastón retorcido; manto largo y pesado; presencia inquietante y silenciosa. *(`referencias/el_marciano.webp`)*
 
 ---
 
@@ -182,7 +183,7 @@
 
 **Personalidad:** frustrado, amargado, pero técnicamente excelente con el arco; disfruta de la cacería en sí misma más que de servir al régimen.
 
-**Referencia visual:** figura encapuchada, rostro cubierto con máscara/bufanda, colores oscuros, mirada afilada, aspecto de cazador urbano. *(Imagen 8)*
+**Referencia visual:** figura encapuchada con sudadera y chaqueta negras; rostro cubierto por una máscara negra hasta los ojos; mechones de cabello claro bajo la capucha; mirada afilada; guantes negros, muñequeras de cuero y antebrazos vendados; aspecto de cazador urbano. *(`referencias/olier_degran.webp`)*
 
 ---
 
@@ -200,7 +201,7 @@
 
 **Personalidad:** deshumanizada por elección propia; le fascina experimentar con magia sobre sujetos humanos, sin escrúpulos ni apego emocional.
 
-**Referencia visual:** cabello oscuro con flequillo recto, vestimenta negra ceremonial con ornamentos dorados (cruces, cadenas, hebillas), postura altiva y ritualista. *(Imagen 9)*
+**Referencia visual:** cabello negro con flequillo recto y una trenza; piel pálida, párpados violáceos, mirada caída y altiva; capucha y manto violeta oscuro con bordados florales; guantes negros; pendientes ornamentados; fuma con una boquilla larga que deja un humo blanco; postura ritualista. *(`referencias/esmeralda.webp`)*
 
 ---
 
