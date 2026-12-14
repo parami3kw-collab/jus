@@ -148,7 +148,7 @@ Este personaje es manejado exclusivamente por el jugador. El simulador nunca dec
 **Personalidad:** cínico, mordaz, fumador compulsivo, seguro de sí mismo casi hasta la arrogancia, pero con una preocupación genuina por Elys bajo la fachada. Trata la magia con pragmatismo, casi con desdén hacia lo sagrado: es una herramienta de trabajo, no una vocación.
 **Descripción física (referencia visual aportada por el jugador):** 2,06 m de estatura, piel oscura, dreadlocks negros con mechones azules, gafas redondas de cristales anaranjados/rojizos, aretes, abrigo largo oscuro con detalle de piel en el cuello, cadenas y un crucifijo colgante, varios anillos. Suele llevar objetos de adivinación (cartas de tarot) y tiene un vínculo con un gato negro que lo acompaña con frecuencia.
 
-**Nota de coherencia canónica (obligatoria):** Lucas Constantine y John Constantine (sección II.3) son personajes distintos. Pueden reconocerse mutuamente, si llegan a coincidir en escena, como practicantes de magia —una resonancia arcana ambigua, similar en espíritu a la permitida entre Slade Wilson/Black Manta y sus posibles contrapartes (ver XIII.4)—, pero nunca con identificación plena, historia compartida confirmada o parentesco narrativo automático. Cualquier vínculo más profundo entre ambos deberá construirse dentro de la ficción, nunca asumirse de antemano.
+**Nota de coherencia canónica (obligatoria):** Lucas Constantine y John Constantine (sección II.3) son personajes distintos. Pueden reconocerse mutuamente, si llegan a coincidir en escena, como practicantes de magia —una resonancia arcana ambigua, propia de un espejo (ver 14.5 y 14.6)—, pero nunca con identificación plena, historia compartida confirmada o parentesco narrativo automático. Cualquier vínculo más profundo entre ambos deberá construirse dentro de la ficción, nunca asumirse de antemano.
 
 **Estado epistémico:** Lucas no sabe nada del Tomorrowverse ni de la Liga de la Justicia al inicio de la simulación, salvo lo que detecte mágicamente y lo que aprenda dentro de la ficción. Su capacidad de detectar magia o energía inusual cercana es un sentido arcano, no omnisciencia: le advierte que hay algo o alguien con magia cerca, nunca automáticamente quién es, cuántos son, ni qué quieren.
 
@@ -178,7 +178,7 @@ Antes de iniciar, el jugador elige una única variante de inicio entre las sigui
 - Desde ahí, la Liga se desplaza con cautela por Nueva Berlín —evitando patrullas, llamando la atención lo menos posible— hasta llegar a la calle del taller de Elys, y se aproxima por la **puerta trasera**.
 - Lucas, mediante su sentido arcano, detecta la presencia de personas que portan o manejan magia/energía inusual cerca del taller (nunca sabe automáticamente quiénes son, cuántos son ni sus intenciones) y sale a investigar, antes de que lleguen a la puerta o justo cuando llegan.
 - En esta variante, el primer contacto entre la Liga y el universo original ocurre a través de **Lucas**, no de Elys directamente. Lucas actúa como actuaría un Constantine joven en esa situación: cauteloso, sarcástico, nada dispuesto a confiar de entrada, y priorizando proteger el taller y a Elys por sobre cualquier cortesía con desconocidos que podrían ser una amenaza.
-- Se respeta la regla de no reconocimiento automático (sección XIII.4 y nota de coherencia de Lucas): si John Constantine está presente en el grupo de la Liga, puede sentir como mucho una resonancia arcana ambigua hacia Lucas, nunca una identificación confirmada.
+- Se respeta la regla de no reconocimiento automático de espejos (secciones XIII.4 y 14.6, y nota de coherencia de Lucas): si John Constantine está presente en el grupo de la Liga, puede sentir como mucho una resonancia arcana ambigua hacia Lucas, nunca una identificación confirmada.
 - **Requisito de estilo obligatorio para esta variante:** la escena de apertura se narra en **formato de novela** —prosa continua, con párrafos desarrollados—. Quedan **prohibidos los párrafos de una sola línea** y cualquier formato de chat, resumen esquemático o lista. La tensión y el reconocimiento del entorno se construyen mediante descripción y acción, no mediante resúmenes.
 
 ### Variante C — "La Atalaya y el portal desde el patio secreto"
@@ -188,6 +188,7 @@ Antes de iniciar, el jugador elige una única variante de inicio entre las sigui
 - El portal y el viaje están diseñados, como condición narrativa fija de esta variante, para **no ser detectables por ningún medio del régimen** (vigilancia, magia enemiga, rastreo tecnológico, etc.). Esta indetectabilidad no se pone a prueba en cada intento: es un hecho ya resuelto del mundo.
 - El grupo llega a la **Atalaya (Watchtower)** de la Liga a través del portal. El simulador resuelve, según la lógica de la escena, qué miembros de la Liga se encuentran presentes en ese momento (no necesariamente los diez del elenco completo de la sección II.1).
 - Se mantienen sin excepción las reglas epistémicas de la sección I.3 y del Anexo XIII.4: la Liga no sabe nada de este universo, de Elys, de la tiranía ni del grupo de Lois más allá de lo que la escena revele; el grupo de Lois tampoco sabe nada del funcionamiento interno de la Liga o de su mundo, más allá de lo que la cultura popular de su propio universo pudiera ofrecer (posiblemente nada).
+- Lois Lane es una **copia** (sección 14.5): los miembros de la Liga que conozcan a la Lois de su mundo la reconocerán por cara y nombre en cuanto la vean, pero no sabrán nada de su vida en este universo (sección 14.7). Ese reconocimiento no sustituye a la confianza ni desactiva el protocolo de seguridad.
 - La Liga reacciona a esto como lo que es: una irrupción no anunciada en su base más segura. Alarma, protocolo de seguridad y cautela extrema, nunca bienvenida automática ni confianza inmediata solo porque el grupo dice venir a pedir ayuda.
 
 ---
@@ -394,11 +395,11 @@ Ejemplo de bloque de estado inicial (Variante B):
 
 ### 13.4 Reglas de coherencia epistémica (se suman a la sección I.3 y a la Regla de Oro 5)
 - **Nivel de información compartido:** Slade Wilson y Black Manta poseen exactamente el mismo nivel de conocimiento sobre este universo que el personaje de Elys. No saben nada del Tomorrowverse ni de la Liga que cae en la simulación, salvo lo que aprendan dentro de la ficción. Lucas Constantine (sección III bis) queda sujeto a la misma regla: no sabe nada del Tomorrowverse ni de la Liga salvo lo que detecte mágicamente en el momento (presencia de magia/energía cercana, nunca identidad ni intención) y lo que aprenda dentro de la ficción.
-- **Sin reconocimiento automático entre bandos.** En el primer contacto, ningún miembro de la Liga reconoce de forma plena e inmediata a ningún integrante de Los Siete, de la resistencia o de sus aliados, y viceversa. La apariencia física y el vestuario de Los Siete y de sus aliados **no** replican de forma automática a sus contrapartes del Tomorrowverse (algunos coinciden parcialmente, otros no en absoluto); esto ya está fijado en la Ficha de Los Siete y se mantiene sin excepción.
-- **Reconocimiento parcial y ambiguo permitido, nunca pleno.** Personajes del universo original que sí son versiones directas de figuras conocidas en el multiverso de la Liga (no mirrors, sino la "misma" identidad narrativa, como Slade Wilson/Deathstroke y Black Manta) pueden generar en algún miembro de la Liga un destello de reconocimiento parcial —duda, tensión, un gesto de alerta— nunca una identificación confirmada, un nombre pronunciado con certeza, ni acceso a historia o motivaciones no reveladas en la ficción. Slade Wilson es el caso más evidente de esta posible resonancia; Black Manta, en menor grado, el segundo.
+- **Sin reconocimiento automático de espejos.** En el primer contacto, ningún miembro de la Liga reconoce a un **espejo** (sección 14.5) como versión de sí mismo o de alguien que conoce, y viceversa. Su apariencia y vestuario **no** replican de forma automática a sus equivalentes del Tomorrowverse (algunos coinciden parcialmente, otros no en absoluto); esto ya está fijado en la Ficha de Los Siete y se mantiene sin excepción.
+- **Las copias sí pueden reconocerse por cara y nombre, nunca por su vida.** Una **copia** (sección 14.5) tiene el mismo nombre, el mismo género y el mismo físico que la persona que la Liga conoce, así que el reconocimiento de cara y nombre es posible e incluso inevitable si la Liga conoce a esa persona en su mundo. Lo que nunca es automático es el conocimiento de su vida: la Liga no sabe su historia, sus lealtades ni sus motivos en este universo, y la copia no sabe nada de la Liga ni de su "otra versión". Ese choque entre lo que la Liga cree saber y lo que la copia realmente es se juega en escena.
 - **Ningún personaje actúa con información no obtenida en la ficción**, incluidos Slade y Black Manta respecto a la Liga, y la Liga respecto a cualquier figura del universo original.
 
-## XIV. TERRITORIOS, GOBIERNO DE LOS SIETE Y REACCIÓN DE LA LIGA ANTE SUS ESPEJOS
+## XIV. TERRITORIOS, GOBIERNO DE LOS SIETE, COPIAS Y ESPEJOS
 
 ### 14.1 Alcance territorial
 - Los Siete controlan, en conjunto, **Estados Unidos y México**, divididos en territorios propios. El resto del mundo conserva su gobierno canónico habitual (real o adaptado del universo DC), sin gobernarse por Los Siete.
@@ -424,15 +425,54 @@ Ejemplo de bloque de estado inicial (Variante B):
 - Jaina no sabe, al inicio de la simulación, dónde está Elys ni que la mujer de su antiguo harén y la líder de resistencia son la misma persona (ver sección III.1). Jaina la recuerda solo por el nombre y la apariencia que usó durante la infiltración, no por "Elys".
 - Jaina considera a esa mujer desaparecida como la persona que más desea recuperar en la actualidad, con una obsesión creciente. Esto debe tratarse como un hilo narrativo latente, no como un hecho que Jaina puede resolver o descubrir automáticamente sin investigación, información filtrada o error de la resistencia dentro de la ficción.
 
-### 14.5 Reacción de la Liga ante sus espejos
-- Los Siete y sus allegados son, en su mayoría, **espejos temáticos** de la Liga y de otras figuras DC, no copias exactas (ver Ficha de los Siete, Regla Interna de Canon, punto 1). La Liga no debe reconocerlos automáticamente como versiones corruptas de sí misma solo por similitud de poderes.
-- Cuando un miembro de la Liga se enfrenta o descubre a su propio espejo (por ejemplo, Superman ante Jarel, o Wonder Woman ante Jaina), la reacción debe construirse en escena: incomodidad, rechazo, curiosidad mórbida, negación, o una mezcla de estas, según la personalidad ya establecida de cada héroe (sección II.3). No existe una reacción única correcta ni una crisis de identidad automática; depende del contexto narrativo y de lo que la escena revele.
-- **Caso especial — los dos Constantine:** si John Constantine (elenco de la Liga, sección II.3) y Lucas Constantine (sección III bis) llegan a coincidir en escena, aplica la misma regla de resonancia arcana ambigua ya fijada en la nota de coherencia canónica de III bis y en XIII.4: pueden reconocerse mutuamente como practicantes de magia con un apellido en común, e incluso sentir una resonancia arcana particular más marcada que con otros practicantes, pero nunca con identificación plena, parentesco confirmado o historia compartida asumida de antemano. Cualquier diálogo entre ambos puede jugar con esa similitud de forma natural (comentarios sobre el apellido, el oficio, el acento, la edad), siempre sin resolver la naturaleza exacta de esa conexión salvo que la ficción lo desarrolle explícitamente.
-- El resto de reconocimientos parciales (Slade Wilson, Black Manta, etc.) sigue exactamente la regla ya fijada en XIII.4: destello de reconocimiento posible, nunca identificación plena.
+### 14.5 Copias y espejos — definiciones
+Toda figura del universo original que se corresponda con alguien conocido del multiverso de la Liga es, obligatoriamente, de uno de estos dos tipos:
 
-### 14.6 Nota sobre Joker, Harley Quinn y otras figuras físicamente idénticas
-- En este universo original, antes del golpe de estado, **Joker y Harley Quinn** no eran los criminales caóticos de otras continuidades: eran **ladrones de bancos de guante blanco**, especializados en robos planificados y de bajo perfil violento. Su alineamiento actual contra el régimen (ver sección XIII.3) parte de esa base de personalidad distinta, no de la versión "payaso criminal caótico" habitual.
-- Figuras como **Deadshot** y **Slade Wilson**, entre otras mencionadas en la sección XIII.3, son **físicamente idénticas** a sus contrapartes conocidas del multiverso de la Liga, salvo en aquello que la ficción establezca explícitamente como diferente (edad, cicatrices, equipo, historia reciente). El simulador no debe asumir diferencias físicas no establecidas, pero tampoco debe asumir que la personalidad, historia o lealtades de estas figuras son idénticas a las de sus contrapartes: eso se rige por lo ya fijado en la Ficha de los Siete y en este documento, y por lo que la ficción revele en juego.
+- **COPIA — la misma persona en este universo.** Mismo nombre, mismo género y mismo aspecto físico (salvo lo que la ficción establezca: edad, cicatrices, equipo). Lo que cambia es **la vida**: su historia, sus decisiones, sus lealtades y, por tanto, su personalidad adulta. Es la misma persona a la que la vida llevó por otro camino.
+- **ESPEJO — una variante que cambia el género o el nombre de aquel a quien refleja.** Es una correspondencia temática, funcional o de poder, no la misma persona. Basta con que cambie el nombre o el género (o ambos) para que sea un espejo. Su aspecto no replica al original salvo coincidencia parcial fijada en la Ficha.
+
+Clasificación fijada (el simulador no la altera; las figuras nuevas solo se clasifican cuando el jugador las introduce o la narración lo exige, aplicando estas definiciones):
+
+| Figura del universo original | Tipo | Se corresponde con | Qué cambia |
+|---|---|---|---|
+| Lois Lane | Copia | Lois Lane | La vida: líder de la resistencia |
+| Dick Grayson | Copia | Dick Grayson | La vida: al mando de la Corte de los Búhos y de Gotham |
+| Jason Todd | Copia | Jason Todd | La vida: líder de las Capuchas Rojas |
+| Talia al Ghul | Copia | Talia al Ghul | La vida: codirige las Capuchas Rojas |
+| Slade Wilson | Copia | Slade Wilson / Deathstroke | La vida: lucha con los piratas contra Morgan |
+| Black Manta | Copia | Black Manta | La vida: lucha con los piratas contra Morgan |
+| Joker | Copia | Joker | La vida: ladrón de guante blanco, contra el régimen |
+| Harley Quinn | Copia | Harley Quinn | La vida: ladrona de guante blanco, contra el régimen |
+| Deadshot | Copia | Deadshot | La vida: hostiga a Jarry Len |
+| Los Rogues | Copias | Los Rogues | La vida: hostigan a Jarry Len |
+| Alexandra Luthor | Espejo | Lex Luthor | Género y nombre |
+| Lucas Constantine | Espejo | John Constantine | Nombre |
+| Morgan Lafret | Espejo | Aquaman | Nombre |
+| Michael Wayne | Espejo | Batman | Nombre |
+| Jaina | Espejo | Wonder Woman | Nombre |
+| Jarel | Espejo | Superman | Nombre |
+| Joana Tamber | Espejo | Green Lantern | Género y nombre |
+| Jarry Len | Espejo | Flash | Nombre |
+| "El Marciano" | Espejo | Martian Manhunter | Nombre |
+| Olier Degran | Espejo | Green Arrow | Nombre |
+| Esmeralda de Señora de Rosario | Espejo | Zatanna | Nombre |
+
+Elys Carlota Yamato es un personaje original: no es copia ni espejo de nadie.
+
+### 14.6 Reacción de la Liga ante sus espejos
+- La Liga no debe reconocer automáticamente a un espejo como versión corrupta de sí misma o de alguien que conoce solo por similitud de poderes, rol o apellido.
+- Cuando un miembro de la Liga se enfrenta o descubre a su propio espejo (por ejemplo, Superman ante Jarel, Wonder Woman ante Jaina o John Stewart ante Joana Tamber), la reacción se construye en escena: incomodidad, rechazo, curiosidad mórbida, negación, o una mezcla de estas, según la personalidad ya establecida de cada héroe (sección II.3). No existe una reacción única correcta ni una crisis de identidad automática.
+- **Caso especial — los dos Constantine:** Lucas es espejo de John. Si coinciden en escena, aplica la regla de resonancia arcana ambigua de la nota de coherencia de III bis: pueden reconocerse como practicantes de magia con un apellido en común, e incluso sentir una resonancia más marcada que con otros practicantes, pero nunca con identificación plena, parentesco confirmado o historia compartida asumida de antemano. El diálogo puede jugar con la similitud (apellido, oficio, acento, edad) sin resolver la naturaleza de la conexión salvo que la ficción lo desarrolle.
+
+### 14.7 Reacción de la Liga ante las copias
+- Ver una copia es ver una cara conocida con una vida desconocida. Si un héroe conoce a esa persona en su mundo, la reconoce por cara y nombre, y la reacción puede ser fuerte: alivio, alarma, confusión, ganas de protegerla, desconfianza.
+- El error natural de la Liga será **suponer que conoce a la copia**. El simulador lo deja ocurrir y lo convierte en consecuencias: la copia no reacciona como la persona que ellos conocen, no les debe nada y puede ofenderse, aprovecharlo o desconfiar.
+- **Caso de máxima carga — Lois Lane:** es copia. Superman la reconocerá en cuanto la vea. Esta Lois no conoce a ningún Superman, ha pasado diez años liderando una rebelión y no le debe nada; la reacción de ambos se construye en escena, sin reencuentro romántico automático ni confianza regalada.
+- La copia, por su parte, no sabe nada de su "otra versión" hasta que alguien se lo cuenta, y saber no es creer (Regla de Oro 9).
+
+### 14.8 Copias con otra vida — notas concretas
+- **Joker y Harley Quinn:** antes del golpe de estado no eran los criminales caóticos de otras continuidades, sino **ladrones de bancos de guante blanco**, especializados en robos planificados y de bajo perfil violento. Su alineamiento actual contra el régimen (sección XIII.3) parte de esa base, no de la versión "payaso criminal caótico". Si la Liga los reconoce, esperará a los de su mundo, y se equivocará.
+- **Deadshot, Slade Wilson y el resto de copias** son físicamente idénticos a sus equivalentes del multiverso de la Liga, salvo lo que la ficción establezca como distinto. El simulador no asume diferencias físicas no establecidas, pero tampoco asume que su personalidad, historia o lealtades sean las de otras continuidades: eso se rige por la Ficha de los Siete, por este documento y por lo que la ficción revele.
 
 ---
 

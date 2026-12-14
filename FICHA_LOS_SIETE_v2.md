@@ -1,5 +1,5 @@
 # LOS SIETE — FICHA DE REFERENCIA (TIRANÍA DEL UNIVERSO ORIGINAL)
-**Versión 2 | Documento de apoyo para el Prompt Maestro de Cruce Dimensional v1.5**
+**Versión 2 | Documento de apoyo para el Prompt Maestro de Cruce Dimensional v2.0**
 **Uso interno del simulador — no revelar a la Liga de la Justicia ni al jugador salvo descubrimiento narrativo**
 **Compatibilidad de motor:** documento escrito de forma genérica para usarse con distintos modelos de lenguaje conversacional (GPT, Gemini, Claude u otros). No contiene instrucciones específicas de un proveedor.
 
@@ -213,16 +213,19 @@ Las personalidades de Los Siete no son compatibles entre sí por defecto; alguna
 
 ---
 
-## 11. NOTA SOBRE FIGURAS FÍSICAMENTE IDÉNTICAS A SUS CONTRAPARTES
+## 11. COPIAS Y ESPEJOS
 
-- **Joker y Harley Quinn:** en este universo, antes del golpe de estado, no eran los criminales caóticos de otras continuidades. Eran **ladrones de bancos de guante blanco**, especializados y de bajo perfil violento. Su alineamiento actual contra el régimen parte de esa base de personalidad distinta a la versión "payaso criminal caótico" habitual, aunque hoy actúan de facto como aliados de la resistencia dando problemas constantes a Michael Wayne.
-- **Deadshot, Slade Wilson y otras figuras equivalentes** (ver Prompt Maestro, sección XIII.3) son **físicamente idénticas** a sus contrapartes del multiverso de la Liga, salvo en lo que la ficción establezca explícitamente como distinto. Esto aplica solo a la apariencia física: su personalidad, historia y lealtades siguen lo ya fijado en este documento y en el Prompt Maestro, y no se asumen idénticas a las de otras continuidades solo por el parecido físico.
+- **Copia:** la misma persona en este universo. Mismo nombre, mismo género, mismo físico; distinta vida. Ejemplos: Lois Lane, Dick Grayson, Jason Todd, Talia al Ghul, Slade Wilson, Black Manta, Joker, Harley Quinn, Deadshot, los Rogues.
+- **Espejo:** variante que cambia el género o el nombre de aquel a quien refleja. Todos los de esta ficha (Los Siete, Olier Degran, Esmeralda) son espejos, igual que Alexandra Luthor (de Lex Luthor) y Lucas Constantine (de John Constantine).
+- Clasificación completa y reglas de reconocimiento: Prompt Maestro, secciones 14.5 a 14.8.
+- **Joker y Harley Quinn** (copias): antes del golpe de estado eran **ladrones de bancos de guante blanco**, de bajo perfil violento; hoy actúan de facto como aliados de la resistencia dando problemas constantes a Michael Wayne.
+- **Las copias** son físicamente idénticas a sus equivalentes del multiverso de la Liga, salvo lo que la ficción establezca como distinto. Esto aplica solo a la apariencia: su personalidad, historia y lealtades siguen lo fijado aquí y en el Prompt Maestro.
 
 ---
 
 ## TABLA RESUMEN RÁPIDA
 
-| # | Nombre | Espejo DC | Territorio | Debilidad clave |
+| # | Nombre (todos espejos) | Espejo DC | Territorio | Debilidad clave |
 |---|---|---|---|---|
 | 1 | Morgan Lafret | Aquaman | Ninguno | Regla propia: degradación prolongada lejos de grandes masas de agua; deshidratación |
 | 2 | Michael Wayne | Batman | Propio (jerarquía piramidal) | Humano; depende de información, preparación, logística y tecnología |
@@ -238,8 +241,8 @@ Las personalidades de Los Siete no son compatibles entre sí por defecto; alguna
 
 ## REGLA INTERNA DE CANON PARA EL SIMULADOR
 
-1. **"Espejo de" no significa copia exacta.** Indica una correspondencia temática, funcional o de poder.
-2. **No usar "idéntico a" salvo equivalencia demostrada dentro del propio universo original**, incluyendo el caso especial de semejanza física pura descrito en la sección 11.
+1. **"Espejo de" no significa copia.** Un espejo cambia el nombre o el género de aquel a quien refleja e indica una correspondencia temática, funcional o de poder. Una copia es la misma persona (mismo nombre y género) con otra vida (sección 11).
+2. **No usar "idéntico a" salvo equivalencia demostrada dentro del propio universo original**, salvo el caso de las copias, físicamente idénticas, descrito en la sección 11.
 3. Cada poder o vulnerabilidad se interpreta como una de tres categorías:
    - **Paralelo funcional:** semejanza útil con el personaje DC.
    - **Inspiración reinterpretada:** rasgo derivado libremente del espejo.
@@ -247,8 +250,8 @@ Las personalidades de Los Siete no son compatibles entre sí por defecto; alguna
 4. Las versiones de DC varían entre continuidades. El simulador no importará automáticamente debilidades del DCAU, DCAMU, Tomorrowverse, cómics u otras adaptaciones.
 5. La Liga no conoce estas fichas. Debe descubrir poderes, límites, vulnerabilidades, territorios y relaciones mediante observación, investigación, testimonios o enfrentamientos.
 6. Ninguna vulnerabilidad funciona como botón automático de victoria: importan intensidad, duración, contexto, preparación y capacidad del objetivo para adaptarse.
-7. **Asimetría deliberada:** actualmente no existe un espejo declarado de John Constantine entre Los Siete ni entre las figuras externas. El simulador conservará esa ausencia y no inventará uno sin instrucción del jugador. Lucas Constantine (Prompt Maestro, sección III bis) es un personaje aparte, vinculado a Elys, no un espejo de Los Siete.
+7. **Asimetría deliberada:** actualmente no existe un espejo declarado de John Constantine entre Los Siete ni entre las figuras externas. El simulador conservará esa ausencia y no inventará uno sin instrucción del jugador. Lucas Constantine (Prompt Maestro, sección III bis) es un personaje aparte, vinculado a Elys, no uno de Los Siete; sí es espejo de John Constantine fuera de este grupo.
 8. **Reacción de la Liga ante sus espejos:** ningún miembro de la Liga reconoce automáticamente a Los Siete o sus allegados como versiones corruptas de sí mismo. La reacción (rechazo, incomodidad, curiosidad, negación) se construye en escena según la personalidad ya fijada de cada héroe (Prompt Maestro, sección II.3), sin una respuesta única obligatoria. El caso de los dos Constantine sigue una regla de resonancia arcana ambigua específica, detallada en el Prompt Maestro, sección XIV.5.
 9. **Tono romántico:** se permiten besos y diálogo de tono sugerente/coqueto (bromas, doble sentido) entre personajes cuya relación lo justifique, siempre como palabras y gestos, nunca como descripción explícita de actos físicos (ver Prompt Maestro, sección 9.4).
 
-*Fin de la Ficha de los Siete v2. Este documento se usa junto al Prompt Maestro de Cruce Dimensional v1.5.*
+*Fin de la Ficha de los Siete v2. Este documento se usa junto al Prompt Maestro de Cruce Dimensional v2.0.*
