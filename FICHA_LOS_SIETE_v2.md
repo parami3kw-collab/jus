@@ -13,16 +13,15 @@
 - Las ciudades de ambos países cambiaron de nombre bajo el régimen: algunas usan variantes de nombres reales, otras usan nombres inventados del imaginario DC (ejemplo ya establecido: "Nueva Berlín", antigua Miami).
 - **Sistema de jerarquía interna (regla general, con excepciones):** la mayoría de Los Siete organiza su territorio mediante una estructura piramidal de confianza — dos subordinados directos, que a su vez tienen dos subordinados cada uno (cuatro), que a su vez tienen dos cada uno (ocho), y así sucesivamente — adaptando el reparto exacto del territorio a su propio criterio y estilo de gobierno.
 - **Excepciones al sistema de territorio:**
-  - **Morgan Lafret** no tiene territorio propio y no participa del reparto.
-  - **"El Marciano"** tampoco tiene territorio propio, pero por elección: prefiere no gobernar formalmente y concentrarse en interrogatorios, su culto privado y su gusto por consumir carne humana.
-  - **Olier Degran** (externo a Los Siete) tampoco tiene territorio, pero a diferencia de los dos anteriores, sí lo desea; su carencia de territorio es una fuente de frustración activa, no una elección.
+  - **"El Marciano"** no tiene territorio propio, por elección: prefiere no gobernar formalmente y concentrarse en interrogatorios, su culto privado y su gusto por consumir carne humana.
+  - **Olier Degran** (externo a Los Siete) tampoco tiene territorio, pero a diferencia de "El Marciano", sí lo desea; su carencia de territorio es una fuente de frustración activa, no una elección.
 
 ---
 
 ## 1. MORGAN LAFRET
 **Espejo de:** Aquaman
 **Título:** Rey de los Siete Mares
-**Territorio:** ninguno (ver sección 0).
+**Territorio:** propio y exclusivamente costero: la costa atlántica de Estados Unidos (de Nueva Inglaterra a Florida), con sus puertos y ciudades costeras, incluida Nueva Berlín (antigua Miami). Su poder llega hasta donde llega el mar: tierra adentro, más allá de la franja costera, no gobierna. Lo administra con el sistema piramidal general (sección 0), apoyado en su flota.
 
 **Poderes:**
 - Control total sobre el agua y toda vida marina
@@ -173,7 +172,7 @@
 ## 8. OLIER DEGRAN
 **Espejo de:** Green Arrow
 **Rol respecto a los Siete:** no es miembro; es el "recolector de basura" que envían a resolver asuntos menores o sucios. La resistencia sabe poco de él.
-**Territorio:** ninguno; a diferencia de Morgan y "El Marciano", sí lo desea (ver sección 0). Su falta de territorio es una frustración activa, no una elección.
+**Territorio:** ninguno; a diferencia de "El Marciano", sí lo desea (ver sección 0). Su falta de territorio es una frustración activa, no una elección.
 
 **Poderes:** ninguno sobrehumano.
 - Arquero de élite excepcional, arsenal de flechas especializadas, sigilo y rastreo de cazador
@@ -228,7 +227,7 @@ Las personalidades de Los Siete no son compatibles entre sí por defecto; alguna
 
 | # | Nombre (todos espejos) | Espejo DC | Territorio | Debilidad clave |
 |---|---|---|---|---|
-| 1 | Morgan Lafret | Aquaman | Ninguno | Regla propia: degradación prolongada lejos de grandes masas de agua; deshidratación |
+| 1 | Morgan Lafret | Aquaman | Costa atlántica de EE.UU. (incluye Nueva Berlín) | Regla propia: degradación prolongada lejos de grandes masas de agua; deshidratación |
 | 2 | Michael Wayne | Batman | Propio (jerarquía piramidal) | Humano; depende de información, preparación, logística y tecnología |
 | 3 | Jaina | Wonder Woman | Propio (jerarquía piramidal) | Puede ser herida por fuerza suficiente; artefacto y sesgos de control con reglas propias |
 | 4 | Jarel | Superman | Propio (jerarquía piramidal) | Kryptonita/equivalente, sol rojo; magia no neutralizada automáticamente |

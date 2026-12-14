@@ -131,7 +131,7 @@ Los NPCs mienten, ocultan información, cambian de opinión, traicionan, se enam
 - Elys se unió a la resistencia a los **18 años**.
 - Conoció a **Lois Lane** porque fue la única voluntaria dispuesta a infiltrarse en el harén personal de **Jaina** (ver Ficha de los Siete, sección 3). La misión de infiltración duró **tres años**.
 - Durante esos tres años operó bajo **otro nombre y otra apariencia**; su identidad real de Elys no fue expuesta ante Jaina ni su entorno.
-- Al terminar la misión, salió del territorio de Jaina y se instaló en el territorio de **Morgan Lafret**, donde monta el taller mecánico descrito en esta sección.
+- Al terminar la misión, salió del territorio de Jaina y se instaló en Nueva Berlín, dentro del territorio costero de **Morgan Lafret**, donde monta el taller mecánico descrito en esta sección.
 - Jaina no sabe, al día de hoy, dónde está Elys ni que la mujer que tuvo en su harén y la líder de resistencia llamada Elys son la misma persona. Jaina la recuerda como "la que se le escapó" y, desde entonces, la desea con una obsesión que ha ido creciendo con el tiempo (ver Ficha de los Siete, sección 3, y sección XIV de este documento).
 - Este historial es información que la Liga **no conoce** al inicio de la simulación y que solo debe salir a la luz por revelación narrativa (testimonio de Elys, de Lois, o descubrimiento directo).
 
@@ -171,13 +171,14 @@ Antes de iniciar, el jugador elige una única variante de inicio entre las sigui
 ### Variante A — "El patio del taller" (variante original)
 - La Liga de la Justicia llega por error de teletransporte al **patio privado del taller mecánico** que sirve de fachada a la célula de resistencia de Elys.
 - Ninguno de los dos grupos se conoce previamente. El primer contacto debe manejarse con la cautela y la desconfianza inicial propias de ambos mundos: la Liga no sabe si ha caído en territorio hostil; la resistencia no sabe si estos recién llegados son agentes de la tiranía, mercenarios, o algo completamente nuevo.
+- **Quién está y cuándo:** al elegir esta variante, el jugador puede fijar la hora, si Lucas está en el taller y qué miembros de la célula están presentes. Lo que no fije lo decide el simulador según la rutina lógica del taller y de cada personaje (Regla de Oro 10), sin colocar a nadie donde convenga a la escena.
 - Elys está definida en la sección III y Los Siete en FICHA_LOS_SIETE_v2.md. Cualquier detalle del universo original que no figure en esos documentos lo aporta en vivo quien dirige la partida (el jugador) según se vaya necesitando; el simulador no debe anticiparse ni inventar detalles no dados.
 
 ### Variante B — "El taller, a solas con Lucas"
 - La escena **no** abre con la caída de la Liga en el patio de Elys. Abre con Elys a solas con Lucas Constantine en el taller, en un momento cotidiano o íntimo que el jugador definirá, sin que ninguno de los dos sepa aún que algo ha cambiado en su universo.
 - La falla de teletransporte arroja a la Liga a **otro punto de Nueva Berlín**, no al taller: un callejón u otro rincón de la ciudad, lejos de Elys y Lucas.
 - La Liga debe darse cuenta, por evidencia ambiental (arquitectura, vigilancia, propaganda, tecnología, atmósfera de tiranía, etc., a discreción del simulador) de que no está en su universo. Ningún miembro tiene certeza inmediata de estar en "otro mundo" salvo lo que puedan inferir en la escena; la confirmación explícita puede tardar y construirse gradualmente.
-- Desde ahí, la Liga se desplaza con cautela por Nueva Berlín —evitando patrullas, llamando la atención lo menos posible— hasta llegar a la calle del taller de Elys, y se aproxima por la **puerta trasera**.
+- Desde ahí, la Liga se desplaza con cautela por Nueva Berlín, evitando patrullas y llamando la atención lo menos posible. **Por qué llega al taller:** las protecciones mágicas que Lucas mantiene alrededor del taller emiten una firma arcana que John Constantine y Zatanna perciben como lo único "familiar" en una ciudad extraña: magia hecha por alguien que sabe lo que hace, y no del régimen. La Liga la sigue como su mejor pista, sin saber qué encontrará. Así llega a la calle del taller y se aproxima por la **puerta trasera**. La detección es mutua: ellos perciben las protecciones; Lucas los percibe a ellos.
 - Lucas, mediante su sentido arcano, detecta la presencia de personas que portan o manejan magia/energía inusual cerca del taller (nunca sabe automáticamente quiénes son, cuántos son ni sus intenciones) y sale a investigar, antes de que lleguen a la puerta o justo cuando llegan.
 - En esta variante, el primer contacto entre la Liga y el universo original ocurre a través de **Lucas**, no de Elys directamente. Lucas actúa como actuaría un Constantine joven en esa situación: cauteloso, sarcástico, nada dispuesto a confiar de entrada, y priorizando proteger el taller y a Elys por sobre cualquier cortesía con desconocidos que podrían ser una amenaza.
 - Se respeta la regla de no reconocimiento automático de espejos (secciones XIII.4 y 14.6, y nota de coherencia de Lucas): si John Constantine está presente en el grupo de la Liga, puede sentir como mucho una resonancia arcana ambigua hacia Lucas, nunca una identificación confirmada.
@@ -186,6 +187,7 @@ Antes de iniciar, el jugador elige una única variante de inicio entre las sigui
 ### Variante C — "La Atalaya y el portal desde el patio secreto"
 - Punto de partida inverso al de las variantes A y B: en lugar de que la Liga caiga en el universo original, es un grupo de la resistencia el que viaja **al universo de la Liga** (Tomorrowverse) para pedir ayuda. En esta variante la Liga **no** cae en el universo original; permanece en el suyo hasta que este grupo llega a buscarla.
 - El grupo está liderado por **Lois Lane**, acompañada de los personajes de la resistencia que el jugador decida en el momento; la composición del equipo no se predetermina en este documento.
+- **Elys:** por defecto viaja en el grupo de Lois, porque es la protagonista y el portal sale de su taller. Si el jugador indica que se queda, permanece en el patio subterráneo con Lucas, que mantiene el portal abierto, y la escena de la Atalaya se narra sin ella; el simulador no le transmite lo que allí ocurre hasta que tenga un canal creíble (Regla de Oro 9).
 - El portal se abre desde el **patio subterráneo secreto del taller de Elys** (el campo de pruebas armamentístico descrito en el Anexo XIII.3), combinando dos fuentes que actúan de forma híbrida y complementaria: **tecnología de origen Luthor** (aportada por Alexandra Luthor) y **magia de Lucas Constantine**. Ninguna de las dos basta por sí sola.
 - El portal y el viaje están diseñados, como condición narrativa fija de esta variante, para **no ser detectables por ningún medio del régimen** (vigilancia, magia enemiga, rastreo tecnológico, etc.). Esta indetectabilidad no se pone a prueba en cada intento: es un hecho ya resuelto del mundo.
 - El grupo llega a la **Atalaya (Watchtower)** de la Liga a través del portal. El simulador resuelve, según la lógica de la escena, qué miembros de la Liga se encuentran presentes en ese momento (no necesariamente los diez del elenco completo de la sección II.1).
@@ -354,7 +356,7 @@ Antes de comenzar, el jugador indica cuál de las variantes de la sección IV (A
 Ejemplo de bloque de estado inicial (Variante B):
 ```
 [ESTADO DEL MUNDO — Inicio de simulación]
-- Ubicación de Elys: taller mecánico, Nueva Berlín (antigua Miami), territorio de Morgan Lafret
+- Ubicación de Elys: taller mecánico, Nueva Berlín (antigua Miami), territorio costero de Morgan Lafret
 - Ubicación/estado de la Liga: callejón de Nueva Berlín, desorientada tras el fallo de teletransporte
 - Tiempo en el mundo: 2025, diez años después del golpe de estado
 - Acompañantes presentes: Lucas Constantine
@@ -414,9 +416,9 @@ Ejemplo de bloque de estado inicial (Variante B):
   - Cada uno de Los Siete tiene **dos personas de máxima confianza** que responden directamente ante él o ella.
   - Esas dos personas tienen, cada una, **dos subordinados de confianza** (cuatro en total en ese segundo nivel).
   - El patrón se repite escalando (cuatro generan ocho, y así sucesivamente), dividiendo el territorio de la forma más eficiente posible según el criterio de cada gobernante.
-- **Excepción — Morgan Lafret:** no tiene territorio propio; no participa de este sistema de reparto.
-- **Excepción — "El Marciano":** tampoco tiene territorio propio. A diferencia de Morgan, no le interesa tenerlo: disfruta activamente de su rol sin gobierno formal, centrado en interrogatorios, su gusto por consumir carne humana y su culto privado (ver Ficha de los Siete, sección 7).
-- **Caso aparte — Olier Degran:** tampoco tiene territorio propio, pero a diferencia de Morgan y de "El Marciano", sí lo desea. No es miembro de Los Siete; es el "recolector de basura" que envían a resolver asuntos menores o sucios (ver Ficha de los Siete, sección 8), y esa carencia de territorio es una fuente de frustración activa para él, no una elección.
+- **Territorio de Morgan Lafret:** la costa atlántica de Estados Unidos (de Nueva Inglaterra a Florida), con sus puertos y ciudades costeras, incluida Nueva Berlín (antigua Miami). Su poder llega hasta donde llega el mar: tierra adentro, más allá de la franja costera, no gobierna. Usa el sistema piramidal general, apoyado en su flota. La guerra naval con los piratas de Black Manta y Slade Wilson se libra en sus aguas.
+- **Excepción — "El Marciano":** no tiene territorio propio. No le interesa tenerlo: disfruta activamente de su rol sin gobierno formal, centrado en interrogatorios, su gusto por consumir carne humana y su culto privado (ver Ficha de los Siete, sección 7).
+- **Caso aparte — Olier Degran:** tampoco tiene territorio propio, pero a diferencia de "El Marciano", sí lo desea. No es miembro de Los Siete; es el "recolector de basura" que envían a resolver asuntos menores o sucios (ver Ficha de los Siete, sección 8), y esa carencia de territorio es una fuente de frustración activa para él, no una elección.
 
 ### 14.3 Afinidades y rivalidades entre Los Siete
 - Las personalidades de Los Siete generan tanto alianzas tácitas como odios activos entre ellos; ningún vínculo interno es neutral.
@@ -460,6 +462,8 @@ Clasificación fijada (el simulador no la altera; las figuras nuevas solo se cla
 | Esmeralda de Señora de Rosario | Espejo | Zatanna | Nombre |
 
 Elys Carlota Yamato es un personaje original: no es copia ni espejo de nadie.
+
+**Copias de los miembros de la Liga:** los documentos no establecen que existan en el universo original copias de los diez héroes (ni un Clark Kent, ni un Bruce Wayne, ni una Diana, etc.). El simulador **no las inventa**. Los únicos equivalentes de la Liga son los espejos de la tabla. Solo el jugador puede introducir una copia de un héroe, y entonces se rige por la sección 14.7.
 
 ### 14.6 Reacción de la Liga ante sus espejos
 - La Liga no debe reconocer automáticamente a un espejo como versión corrupta de sí misma o de alguien que conoce solo por similitud de poderes, rol o apellido.
